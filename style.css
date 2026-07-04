@@ -1,0 +1,133 @@
+/* 1. GLOBAL & CONTAINER STYLES */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+    padding: 0;
+}
+
+h1 {
+    color: blue;
+    font-size: clamp(24px, 5vw, 45px); /* Scales down safely on phones */
+    text-align: center;
+}
+
+.Study {
+    color: black;
+    font-size: clamp(18px, 4vw, 35px);
+}
+
+.header-card {
+    background-color: rgba(129, 158, 185, 0.308);
+    border-radius: 5px;
+    text-align: center;
+    padding: 15px;
+}
+
+.my-container {
+    background-color: black;
+    border-radius: 5px 5px 0px 0px;
+    color: white;
+    font-weight: bold;
+    font-size: clamp(18px, 3vw, 30px);
+    padding: 10px;
+}
+
+.card-container {
+    background-color: rgba(129, 158, 185, 0.308);
+    border-radius: 5px;
+    padding-bottom: 15px;
+    margin-top: 20px;
+}
+
+.student, .admission, .class {
+    padding: 10px;
+}
+
+label {
+    font-size: clamp(16px, 2.5vw, 30px);
+}   
+        
+input[type="text"], select {
+    width: 100%;
+    max-width: 450px; /* Looks neat on laptop, fills screen on mobile */
+    height: 40px;
+    font-size: 18px;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* 2. TABLE STYLES */
+.grading {
+    background-color: rgba(129, 158, 185, 0.308);
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+.performance {
+    background-color: blue;
+    font-size: 20px;
+    border-radius: 5px 5px 0px 0px;
+    color: white; 
+    font-weight: bold;
+    padding: 10px;
+} 
+
+.subheading {
+    background-color: black;
+    color: white;
+    font-size: clamp(11px, 1.8vw, 24px); 
+}
+
+.grading-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto; /* Lets columns resize fluidly based on screen space */
+}
+
+/* Fluid column allocation */
+.col-subject { width: 32%; }
+.col-rest { width: 17%; }
+
+td, th {
+    padding: 6px 4px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+td:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+.input-score, .output-box {
+    box-sizing: border-box;
+    width: 100%;
+    height: 32px;
+    text-align: center;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+.submit-button {
+    background-color: blue;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 4px;
+    border: none;
+    padding: 12px 30px;
+    display: block;
+    margin: 25px auto;
+    cursor: pointer;
+}
+
+/* 3. MOBILE OVERLAP FIX */
+@media (max-width: 600px) {
+    .grading-table { font-size: 12px; } /* Shrinks subject text so names don't cut off */
+    td:first-child { white-space: normal; } /* Allows long text to wrap into 2 rows */
+    .input-score, .output-box { height: 26px; font-size: 12px; } /* Makes input boxes small */
+}
+
+  

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grading System</title>
+  <link rel="stylesheet" href="f.css">
+</head>
+<body>
+    <div class="header-card">
+    <h1>STUDENT GRADING SYSTEM</h1>
+    <p class="Study">Case Study:Standard Secondary School</p>
+    </div>
+
+    <form> 
+
+       <!--This single parent wrapper holds everything together -->
+       <div class="card-container">
+
+        <div class="my-container">
+        <p class="student-information">Student Information</p>
+        </div>
+
+        <div class="student">
+        <label for="name">Student Name</label>
+        <input type="text" id="name" placeholder="e.g., Adesewa Elizabeth" required>
+        </div>
+
+        <div class="admission">
+        <label for="admission">Admission Number</label>
+        <input type="text" id="admission" placeholder="e.g., OOHS/2026/001" required>
+        </div>
+
+       <div class="class">
+        <label for="class">Class</label><br>
+        <select id="class" required>
+            <option value="" class="class-placeholder" disabled selected hidden>Choose Class</option> 
+            <option>SSS1</option>
+            <option>SSS2</option>
+            <option>SSS3</option>
+        </select>
+       </div>
+       </div>
+     
+    
+    <section class="grading">
+
+        <div class="performance">
+        <p class="entry">Subject Performance entry</p>
+        </div>
+        <table class="grading-table">
+
+            <thead class="subheading">
+                <tr>
+                    <th class="col-subject">Subject</th>
+                    <th class="col-rest">C.A,<br><small>Score(Max 40)</small></th>
+                    <th class="col-rest">Exam Score<br><small>(Max 60)</small></th>
+                    <th class="col-rest">Total Score</th>
+                    <th class="col-rest">Grade</th>
+                </tr>
+            </thead>
+
+            <!-- 2. THE DATA CELLS (Exactly 5 columns maching the headers) -->  
+            <tbody>
+                <tr>
+                    <td>Mathematics</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+
+                <tr>
+                    <td>English Language</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+                    
+                <tr>
+                    <td>Biology</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+
+                <tr>
+                    <td>Physics</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+
+                <tr>
+                    <td>Chemistry</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+
+
+                <tr>
+                    <td>Civic Education</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+
+      
+                 <tr>
+                    <td>Economics</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+
+
+                <tr>
+                    <td>Geography</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+
+                <tr>
+                    <td>Agricultural Science</td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="40"></td>
+                    <td><input type="number" class="input-score" placeholder="0" min="0" max="60"></td>
+                    <td><input type="number" class="output-box" placeholder="0" readonly></td>
+                    <td><input type="text" class="output-box" placeholder="N/A" readonly></td>
+                </tr>
+    
+            </tbody>
+        </table>
+    </section>
+
+    <!-- The closing form tag -->
+    <button  type="submit" class="submit-button">Compute Result</button>
+    </form>
+
+    <!-- Links for separate javasript file -->
+     <script src="script.js"></script>
+</body>
+</html>
